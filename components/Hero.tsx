@@ -10,11 +10,11 @@ export default function Hero() {
       <div className="container-wide grid items-center gap-14 pb-24 pt-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:pb-28 lg:pt-16">
         <div>
           <h1 className="font-display text-[44px] font-extrabold leading-[1] tracking-[-0.02em] sm:text-[60px] lg:text-[72px]">
-            Coding and robotics classes where Nairobi kids build real things.
+            Coding and robotics classes where your child builds real things.
           </h1>
           <p className="mt-6 max-w-[34rem] text-[19px] leading-[1.6] text-muted sm:text-[20px]">
-            Ages 6 to 18. Your child writes code, wires up sensors and makes a robot move, with an
-            engineer beside them when it doesn't work the first time.
+            For ages 6 to 18 in Nairobi. Students write code, wire up sensors and make a robot move,
+            with an engineer beside them when it doesn't work the first time.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
