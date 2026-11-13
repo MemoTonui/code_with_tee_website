@@ -46,7 +46,7 @@ export default function Intro() {
 
         <ol className="mt-14 grid gap-6 md:grid-cols-3">
           {steps.map((s, i) => (
-            <li key={s.title} className={`rounded-[6px] border-2 border-ink bg-white p-6 shadow-press ${s.tilt}`}>
+            <li key={s.title} className={`rounded-[6px] border border-ink/10 bg-white p-6 shadow-soft ${s.tilt}`}>
               <p className="font-hand text-[22px] font-bold text-pink">step {i + 1}</p>
               <h3 className="mt-1 font-display text-[24px] font-bold leading-[1.15]">{s.title}</h3>
               <p className="mt-2 text-[17px] leading-[1.55] text-muted">{s.body}</p>

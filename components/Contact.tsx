@@ -52,10 +52,10 @@ export default function Contact() {
   }
 
   const field =
-    "w-full rounded-[8px] border-2 border-ink/25 bg-white px-4 py-3 text-[17px] text-ink outline-none transition placeholder:text-muted/60 focus:border-ink";
+    "w-full rounded-[8px] border border-ink/10/25 bg-white px-4 py-3 text-[17px] text-ink outline-none transition placeholder:text-muted/60 focus:border-ink";
 
   return (
-    <section id="contact" className="bench scroll-mt-20 border-t-[3px] border-ink py-20 sm:py-24">
+    <section id="contact" className="bench scroll-mt-20 py-20 sm:py-24">
       <div className="container-wide grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
         <div className="max-w-[46ch]">
           <h2 className="font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[48px]">
@@ -70,7 +70,7 @@ export default function Contact() {
             we'll work it out together.
           </p>
 
-          <div className="mt-10 border-t-2 border-ink pt-6 text-[17px] leading-[1.6]">
+          <div className="mt-10 border-t border-ink/10 pt-6 text-[17px] leading-[1.6]">
             <p className="font-hand text-[22px] font-bold text-pink">Prefer to talk first?</p>
             <p className="text-muted">
               WhatsApp us on{" "}
@@ -86,7 +86,7 @@ export default function Contact() {
           </div>
         </div>
 
-        <div className="relative rounded-[6px] border-2 border-ink bg-white p-6 shadow-press sm:p-9">
+        <div className="relative rounded-[6px] border border-ink/10 bg-white p-6 shadow-soft sm:p-9">
           {sent ? (
             <div className="flex min-h-[420px] flex-col justify-center" role="status">
               <h3 className="font-display text-[28px] font-extrabold">Thanks, we've got your message.</h3>
@@ -135,8 +135,8 @@ export default function Contact() {
                         type="button"
                         aria-pressed={selected}
                         onClick={() => setInterest(item)}
-                        className={`rounded-full border-2 px-4 py-2 text-[15px] font-bold transition-colors ${
-                          selected ? "border-ink bg-ink text-white" : "border-ink/25 bg-white text-ink hover:border-ink"
+                        className={`rounded-full border px-4 py-2 text-[15px] font-bold transition-colors ${
+                          selected ? "border-ink bg-ink text-white" : "border-ink/20 bg-white text-ink hover:border-ink/50"
                         }`}
                       >
                         {item}
@@ -186,7 +186,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={status === "sending"}
-                className="w-full rounded-[10px] bg-yellow px-7 py-4 text-[17px] font-bold text-ink shadow-press transition-transform hover:-translate-y-0.5 active:translate-y-0.5 active:shadow-none disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
+                className="w-full rounded-[10px] bg-yellow px-7 py-4 text-[17px] font-bold text-ink shadow-soft transition-transform hover:-translate-y-0.5  disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
               >
                 {status === "sending" ? "Sending…" : "Send enquiry"}
               </button>

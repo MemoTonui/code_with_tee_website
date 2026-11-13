@@ -36,9 +36,9 @@ export default function SoftwareEngineering() {
             <article
               key={s.id}
               id={s.id}
-              className="scroll-mt-24 overflow-hidden rounded-[6px] border-2 border-ink bg-white shadow-press"
+              className="scroll-mt-24 overflow-hidden rounded-[6px] border border-ink/10 bg-white shadow-soft"
             >
-              <div className={`h-3 ${s.band}`} aria-hidden="true" />
+              <div className={`h-1.5 ${s.band}`} aria-hidden="true" />
               <div className="p-7 sm:p-8">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4">
                   <h3 className="font-display text-[28px] font-extrabold leading-tight">{s.name}</h3>
@@ -47,7 +47,7 @@ export default function SoftwareEngineering() {
                 <p className="mt-3 text-[17px] leading-[1.6] text-muted">{s.body}</p>
                 <ul className="mt-6 flex flex-wrap gap-2" aria-label={`${s.name} topics`}>
                   {s.topics.map((t) => (
-                    <li key={t} className="rounded-full border-2 border-ink px-3 py-1 text-[14px] font-bold">
+                    <li key={t} className="rounded-full bg-bench px-3 py-1 text-[14px] font-bold">
                       {t}
                     </li>
                   ))}

@@ -88,7 +88,7 @@ export default function Page() {
           Hands-on classes for ages 6 to 18.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
-          <Link href="/#contact" className="rounded-[10px] bg-yellow px-6 py-3.5 font-bold text-ink shadow-press">
+          <Link href="/#contact" className="rounded-[10px] bg-yellow px-6 py-3.5 font-bold text-ink shadow-soft">
             Book a trial class
           </Link>
           <Link href="/#contact" className="px-2 py-3 font-semibold underline underline-offset-4">
@@ -117,7 +117,7 @@ export default function Page() {
         <h2 className="font-display text-[34px] font-extrabold tracking-[-0.015em]">Classes by age</h2>
         <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {levels.map((l) => (
-            <article key={l.title} className="rounded-[6px] border-2 border-ink bg-white p-6 shadow-press">
+            <article key={l.title} className="rounded-[6px] border border-ink/10 bg-white p-6 shadow-soft">
               <p className="font-bold text-pink">Ages {l.ages}</p>
               <h3 className="mt-1 font-display text-2xl font-extrabold">{l.title}</h3>
               <p className="mt-2">{l.body}</p>
@@ -137,7 +137,7 @@ export default function Page() {
         <h2 className="font-display text-[34px] font-extrabold tracking-[-0.015em]">Frequently asked questions</h2>
         <div className="mt-6 space-y-4">
           {faqs.map((f) => (
-            <details key={f.q} className="border-b-2 border-ink/15 py-4">
+            <details key={f.q} className="border-b border-ink/10/15 py-4">
               <summary className="cursor-pointer font-semibold">{f.q}</summary>
               <p className="mt-2 text-muted">{f.a}</p>
             </details>
@@ -149,7 +149,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-4 py-16 text-center">
         <h2 className="font-display text-[34px] font-extrabold tracking-[-0.015em]">Ready to start?</h2>
         <p className="mt-2">Book a trial class and see what your child can build.</p>
-        <Link href="/#contact" className="mt-6 inline-block rounded-[10px] bg-yellow px-6 py-3.5 font-bold text-ink shadow-press">
+        <Link href="/#contact" className="mt-6 inline-block rounded-[10px] bg-yellow px-6 py-3.5 font-bold text-ink shadow-soft">
           Book a trial class
         </Link>
       </section>

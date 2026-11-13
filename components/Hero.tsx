@@ -2,7 +2,7 @@ import Image from "next/image";
 import classPhoto from "@/app/images/linda-teaching.jpg";
 import benchPhoto from "@/app/images/linda1.jpg";
 
-const chips = ["Ages 6–18", "Software and robotics", "Project-based", "No experience needed"];
+const ticks = ["no experience needed", "software or robotics, or both", "every learner builds something"];
 
 export default function Hero() {
   return (
@@ -20,7 +20,7 @@ export default function Hero() {
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
             <a
               href="#contact"
-              className="rounded-[10px] bg-yellow px-6 py-3.5 text-[17px] font-bold text-ink shadow-press transition-transform hover:-translate-y-0.5 active:translate-y-0.5 active:shadow-none"
+              className="rounded-[10px] bg-yellow px-6 py-3.5 text-[17px] font-bold text-ink shadow-soft transition-transform hover:-translate-y-0.5 "
             >
               Book a trial class
             </a>
@@ -29,16 +29,14 @@ export default function Hero() {
             </a>
           </div>
 
-          <ul className="mt-10 flex flex-wrap gap-2.5">
-            {chips.map((c) => (
-              <li key={c} className="rounded-full border-2 border-ink bg-white px-4 py-1.5 text-[15px] font-bold">
-                {c}
-              </li>
+          <ul className="mt-9 font-hand text-[22px] font-bold leading-[1.45] text-pink sm:text-[24px]">
+            {ticks.map((t) => (
+              <li key={t}>✓ {t}</li>
             ))}
           </ul>
         </div>
 
-        <div className="relative mx-2 mb-10 sm:mx-8 lg:mx-0">
+        <div className="relative mx-2 mb-10 mt-6 sm:mx-8 lg:mx-0 lg:mt-0">
           <p className="absolute -top-12 right-0 z-10 rotate-[4deg] text-right font-hand text-[22px] font-bold leading-[1.1] text-teal sm:text-[25px]">
             A real LSR class,
             <br />

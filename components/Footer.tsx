@@ -18,7 +18,7 @@ const links = [
 
 export default function Footer() {
   return (
-    <footer className="border-t-[3px] border-ink bg-ink text-white">
+    <footer className="bg-ink text-white">
       <div className="container-wide grid gap-10 py-14 md:grid-cols-[1.3fr_0.85fr_0.85fr]">
         <div>
           <div className="w-fit rounded-[6px] bg-white px-2">

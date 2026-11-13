@@ -40,7 +40,7 @@ export default function Learning() {
 
         {/* Ruler: desktop only, the stages carry the same info on mobile */}
         <div
-          className="ruler relative mt-14 hidden h-[64px] rounded-[6px] border-[3px] border-ink md:block"
+          className="ruler relative mt-14 hidden h-[64px] rounded-[6px] shadow-soft md:block"
           aria-hidden="true"
         >
           {marks.map((m, i) => (
@@ -56,7 +56,7 @@ export default function Learning() {
 
         <ol className="mt-10 grid gap-y-8 md:mt-0 md:grid-cols-4">
           {stages.map((s) => (
-            <li key={s.ages} className="border-l-[3px] border-ink pl-5 pr-4 md:pt-7">
+            <li key={s.ages} className="border-l border-ink/15 pl-5 pr-4 md:pt-7">
               <p className="font-bold text-pink">Ages {s.ages}</p>
               <h3 className="mt-0.5 font-display text-[26px] font-extrabold">{s.name}</h3>
               <p className="mt-2 text-[16px] leading-[1.55] text-muted">{s.body}</p>

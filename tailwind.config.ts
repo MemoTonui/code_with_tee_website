@@ -23,7 +23,7 @@ const config: Config = {
       },
       boxShadow: {
         print: "0 14px 32px rgba(23,35,60,.18)",
-        press: "0 4px 0 #17233C",
+        soft: "0 1px 2px rgba(23,35,60,.06), 0 10px 28px rgba(23,35,60,.09)",
       },
     },
   },

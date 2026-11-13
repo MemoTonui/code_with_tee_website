@@ -77,7 +77,7 @@ export default function About() {
               </div>
 
               {p.quote && (
-                <figure className="mt-7 rounded-[6px] border-2 border-ink bg-white p-5 shadow-press">
+                <figure className="mt-7 rounded-[6px] border border-ink/10 bg-white p-5 shadow-soft">
                   <blockquote className="font-display text-[19px] font-bold leading-[1.4]">“{p.quote}”</blockquote>
                   <figcaption className="mt-2 font-hand text-[19px] font-bold text-teal">Alfred</figcaption>
                 </figure>

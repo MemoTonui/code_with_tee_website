@@ -38,7 +38,6 @@ body {
 /* Plain paper sections sit on the bench with a hard ink edge */
 .paper {
   background: #fff;
-  border-top: 3px solid var(--ink);
 }
 
 /* A printed photo: white border and a soft drop */

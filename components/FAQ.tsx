@@ -45,7 +45,7 @@ export default function FAQ() {
           </p>
         </div>
 
-        <div className="divide-y-2 divide-line rounded-[6px] border-2 border-ink bg-white px-6 shadow-press sm:px-8">
+        <div className="divide-y divide-line rounded-[6px] border border-ink/10 bg-white px-6 shadow-soft sm:px-8">
           {faqs.map((faq) => (
             <details key={faq.question} className="group py-5">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-[18px] font-bold">

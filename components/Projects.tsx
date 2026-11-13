@@ -10,7 +10,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="scroll-mt-20 border-t-[3px] border-ink bg-ink py-20 text-white sm:py-24"
+      className="scroll-mt-20 bg-ink py-20 text-white sm:py-24"
       style={{
         backgroundImage:
           "linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px)",
@@ -35,7 +35,7 @@ export default function Projects() {
 
         <ul className="grid gap-x-10 sm:grid-cols-2">
           {projects.map((p) => (
-            <li key={p.title} className="border-t-2 border-white/20 py-6">
+            <li key={p.title} className="border-t border-white/15 py-6">
               <h3 className="font-display text-[24px] font-bold">{p.title}</h3>
               <p className="mt-1.5 text-[16px] leading-[1.6] text-white/75">{p.body}</p>
             </li>
