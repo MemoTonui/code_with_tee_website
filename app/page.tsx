@@ -7,7 +7,6 @@ import AgeGroups from "@/components/AgeGroups";
 import Philosophy from "@/components/Philosophy";
 import WhyItMatters from "@/components/WhyItMatters";
 import About from "@/components/About";
-import AboutAlf from "@/components/AboutAlf";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import Intro from "@/components/Intro";
@@ -35,8 +34,6 @@ export default function Home() {
         <Projects />
 
         <About />
-
-        <AboutAlf />
 
         <FAQ />
 

@@ -63,7 +63,7 @@ export default function Page() {
   return (
     <>
     <Header />
-    <main className="pb-8">
+    <main className="bench pb-16">
       <JsonLd
         data={[
           courseSchema({
@@ -82,13 +82,13 @@ export default function Page() {
 
       {/* Hero */}
       <section className="mx-auto max-w-5xl px-4 py-16 text-center">
-        <h1 className="text-[34px] font-bold leading-[1.12] tracking-[-0.02em] md:text-[44px]">Coding Classes for Kids in Nairobi</h1>
+        <h1 className="font-display text-[40px] font-extrabold leading-[1.02] tracking-[-0.02em] md:text-[60px]">Coding Classes for Kids in Nairobi</h1>
         <p className="mx-auto mt-4 max-w-2xl text-lg">
           Your child builds real games, apps and robots — and learns to think like an engineer.
           Hands-on classes for ages 6 to 18.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
-          <Link href="/#contact" className="rounded-xl bg-pink px-6 py-3.5 font-semibold text-white hover:bg-ink">
+          <Link href="/#contact" className="rounded-[10px] bg-yellow px-6 py-3.5 font-bold text-ink shadow-press">
             Book a trial class
           </Link>
           <Link href="/#contact" className="px-2 py-3 font-semibold underline underline-offset-4">
@@ -99,7 +99,7 @@ export default function Page() {
 
       {/* Why */}
       <section className="mx-auto max-w-5xl px-4 py-12">
-        <h2 className="text-[30px] font-bold tracking-[-0.02em]">Why coding for kids?</h2>
+        <h2 className="font-display text-[34px] font-extrabold tracking-[-0.015em]">Why coding for kids?</h2>
         <p className="mt-4">
           Coding teaches children to break big problems into small steps, test ideas and keep going
           when something doesn&apos;t work. Those skills carry into maths, science and everyday
@@ -114,12 +114,12 @@ export default function Page() {
 
       {/* Levels */}
       <section className="mx-auto max-w-5xl px-4 py-12">
-        <h2 className="text-[30px] font-bold tracking-[-0.02em]">Classes by age</h2>
+        <h2 className="font-display text-[34px] font-extrabold tracking-[-0.015em]">Classes by age</h2>
         <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {levels.map((l) => (
-            <article key={l.title} className="rounded-[20px] border border-line bg-white p-6">
-              <p className="font-semibold text-pink">Ages {l.ages}</p>
-              <h3 className="mt-1 text-xl font-bold">{l.title}</h3>
+            <article key={l.title} className="rounded-[6px] border-2 border-ink bg-white p-6 shadow-press">
+              <p className="font-bold text-pink">Ages {l.ages}</p>
+              <h3 className="mt-1 font-display text-2xl font-extrabold">{l.title}</h3>
               <p className="mt-2">{l.body}</p>
             </article>
           ))}
@@ -134,10 +134,10 @@ export default function Page() {
 
       {/* FAQ */}
       <section className="mx-auto max-w-5xl px-4 py-12">
-        <h2 className="text-[30px] font-bold tracking-[-0.02em]">Frequently asked questions</h2>
+        <h2 className="font-display text-[34px] font-extrabold tracking-[-0.015em]">Frequently asked questions</h2>
         <div className="mt-6 space-y-4">
           {faqs.map((f) => (
-            <details key={f.q} className="border-b border-line py-4">
+            <details key={f.q} className="border-b-2 border-ink/15 py-4">
               <summary className="cursor-pointer font-semibold">{f.q}</summary>
               <p className="mt-2 text-muted">{f.a}</p>
             </details>
@@ -147,9 +147,9 @@ export default function Page() {
 
       {/* CTA */}
       <section className="mx-auto max-w-5xl px-4 py-16 text-center">
-        <h2 className="text-[30px] font-bold tracking-[-0.02em]">Ready to start?</h2>
+        <h2 className="font-display text-[34px] font-extrabold tracking-[-0.015em]">Ready to start?</h2>
         <p className="mt-2">Book a trial class and see what your child can build.</p>
-        <Link href="/#contact" className="mt-6 inline-block rounded-xl bg-pink px-6 py-3.5 font-semibold text-white hover:bg-ink">
+        <Link href="/#contact" className="mt-6 inline-block rounded-[10px] bg-yellow px-6 py-3.5 font-bold text-ink shadow-press">
           Book a trial class
         </Link>
       </section>

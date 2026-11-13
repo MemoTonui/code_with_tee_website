@@ -8,23 +8,36 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="scroll-mt-20 bg-ink py-20 text-white sm:py-24">
+    <section
+      id="projects"
+      className="scroll-mt-20 border-t-[3px] border-ink bg-ink py-20 text-white sm:py-24"
+      style={{
+        backgroundImage:
+          "linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px)",
+        backgroundSize: "32px 32px",
+      }}
+    >
       <div className="container-wide grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
         <div>
-          <h2 className="text-[30px] font-bold leading-[1.15] tracking-[-0.02em] sm:text-[38px]">
+          <h2 className="font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[48px]">
             What students make
           </h2>
-          <p className="mt-4 max-w-[44ch] text-[17px] leading-7 text-white/70">
+          <p className="mt-4 max-w-[26rem] text-[18px] leading-[1.6] text-white/75">
             Projects give students a reason to learn. What each one builds depends on their age,
             experience and interests.
+          </p>
+          <p className="mt-8 -rotate-[3deg] font-hand text-[24px] font-bold text-yellow">
+            and sometimes something
+            <br />
+            nobody has thought of yet
           </p>
         </div>
 
         <ul className="grid gap-x-10 sm:grid-cols-2">
           {projects.map((p) => (
-            <li key={p.title} className="border-t border-white/15 py-6">
-              <h3 className="text-xl font-semibold">{p.title}</h3>
-              <p className="mt-2 text-[16px] leading-7 text-white/70">{p.body}</p>
+            <li key={p.title} className="border-t-2 border-white/20 py-6">
+              <h3 className="font-display text-[24px] font-bold">{p.title}</h3>
+              <p className="mt-1.5 text-[16px] leading-[1.6] text-white/75">{p.body}</p>
             </li>
           ))}
         </ul>

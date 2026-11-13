@@ -6,9 +6,9 @@ import { Menu, X } from "lucide-react";
 import lsrLogo from "@/app/images/lsr-logo.png";
 
 const links = [
-  { label: "Software engineering", href: "/#software" },
+  { label: "Software", href: "/#software" },
   { label: "Robotics", href: "/#robotics" },
-  { label: "Ages 6–18", href: "/#learning" },
+  { label: "By age", href: "/#learning" },
   { label: "About us", href: "/#about" },
   { label: "FAQ", href: "/#faq" },
 ];
@@ -17,15 +17,15 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur">
-      <div className="container-wide flex h-[76px] items-center justify-between">
-        <a href="/#home" className="flex shrink-0 items-center" aria-label="LSR — Learn. Solve. Repeat. Home">
-          <Image src={lsrLogo} alt="LSR — Learn. Solve. Repeat." className="h-auto w-[130px] sm:w-[150px]" priority />
+    <header className="bench sticky top-0 z-50 border-b-2 border-ink">
+      <div className="container-wide flex h-[80px] items-center justify-between">
+        <a href="/#home" className="-my-3 flex shrink-0 items-center" aria-label="LSR — Learn. Solve. Repeat. Home">
+          <Image src={lsrLogo} alt="LSR — Learn. Solve. Repeat." className="h-auto w-[132px] sm:w-[150px]" priority />
         </a>
 
         <nav className="hidden items-center gap-8 lg:flex" aria-label="Main">
           {links.map((link) => (
-            <a key={link.href} href={link.href} className="text-[15px] font-medium text-muted transition-colors hover:text-ink">
+            <a key={link.href} href={link.href} className="text-[16px] font-bold hover:underline hover:underline-offset-4">
               {link.label}
             </a>
           ))}
@@ -33,7 +33,7 @@ export default function Header() {
 
         <a
           href="/#contact"
-          className="hidden rounded-xl bg-pink px-5 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-ink lg:inline-block"
+          className="hidden rounded-[10px] bg-ink px-5 py-3 text-[16px] font-bold text-white transition-colors hover:bg-pink lg:inline-block"
         >
           Book a trial class
         </a>
@@ -41,7 +41,7 @@ export default function Header() {
         <button
           type="button"
           onClick={() => setOpen((value) => !value)}
-          className="rounded-xl border border-line p-2.5 lg:hidden"
+          className="rounded-[10px] border-2 border-ink bg-white p-2 lg:hidden"
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
         >
@@ -50,17 +50,17 @@ export default function Header() {
       </div>
 
       {open && (
-        <div className="border-t border-line bg-white lg:hidden">
-          <nav className="container-wide flex flex-col py-4" aria-label="Mobile">
+        <div className="border-t-2 border-ink bg-white lg:hidden">
+          <nav className="container-wide flex flex-col py-3" aria-label="Mobile">
             {links.map((link) => (
-              <a key={link.href} href={link.href} onClick={() => setOpen(false)} className="py-3.5 text-base font-medium">
+              <a key={link.href} href={link.href} onClick={() => setOpen(false)} className="py-3.5 text-lg font-bold">
                 {link.label}
               </a>
             ))}
             <a
               href="/#contact"
               onClick={() => setOpen(false)}
-              className="mt-4 rounded-xl bg-pink px-6 py-3.5 text-center font-semibold text-white"
+              className="mb-2 mt-3 rounded-[10px] bg-yellow px-6 py-3.5 text-center font-bold text-ink shadow-press"
             >
               Book a trial class
             </a>

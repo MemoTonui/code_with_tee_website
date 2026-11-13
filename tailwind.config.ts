@@ -4,26 +4,28 @@ const config: Config = {
   content: ["./app/**/*.{js,ts,jsx,tsx,mdx}", "./components/**/*.{js,ts,jsx,tsx,mdx}"],
   theme: {
     extend: {
-      fontFamily: { poppins: ["var(--font-poppins)", "sans-serif"] },
+      fontFamily: {
+        display: ["var(--font-display)", "sans-serif"],
+        body: ["var(--font-body)", "sans-serif"],
+        hand: ["var(--font-hand)", "cursive"],
+      },
       colors: {
         ink: "#17233C",
         pink: "#E91E63",
-        mint: "#61C4CC",
-        yellow: "#FFD447",
-        purple: "#44357D",
-        cream: "#FFFDF7",
-        peach: "#FFE8D7",
-        blue: "#DCEBFF",
-        teal: "#61C4CC",
+        teal: "#1F8F99", // darker than the logo teal so text and lines pass contrast
+        "teal-logo": "#2FA9B4",
+        yellow: "#FFC93C",
+        bench: "#E6ECE6",
+        grid: "#CFD9D1",
+        muted: "#3A465C",
+        line: "#DCE3DC",
         dark: "#17233C",
-        muted: "#56607A",
-        mist: "#EEF3F7",
-        line: "#E3E8EF",
       },
       boxShadow: {
-        card: "0 12px 30px rgba(43,36,85,.08)"
-      }
-    }
+        print: "0 14px 32px rgba(23,35,60,.18)",
+        press: "0 4px 0 #17233C",
+      },
+    },
   },
 };
 export default config;

@@ -9,19 +9,19 @@ const WHATSAPP_MESSAGE = "Hi LSR, I'd like to know more about your classes.";
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
 
 const links = [
-  { label: "Software engineering", href: "/#software" },
+  { label: "Software", href: "/#software" },
   { label: "Robotics", href: "/#robotics" },
-  { label: "Ages 6–18", href: "/#learning" },
+  { label: "By age", href: "/#learning" },
   { label: "About us", href: "/#about" },
   { label: "Coding classes for kids", href: "/coding-classes-for-kids-nairobi" },
 ];
 
 export default function Footer() {
   return (
-    <footer className="bg-ink text-white">
+    <footer className="border-t-[3px] border-ink bg-ink text-white">
       <div className="container-wide grid gap-10 py-14 md:grid-cols-[1.3fr_0.85fr_0.85fr]">
         <div>
-          <div className="w-fit rounded-xl bg-white px-2">
+          <div className="w-fit rounded-[6px] bg-white px-2">
             <Image src={lsrLogo} alt="LSR — Learn. Solve. Repeat." className="h-auto w-[130px]" />
           </div>
           <p className="mt-5 max-w-[38ch] text-[15px] leading-6 text-white/70">
@@ -31,7 +31,7 @@ export default function Footer() {
         </div>
 
         <nav aria-label="Footer">
-          <p className="font-semibold">Explore</p>
+          <p className="font-display text-[18px] font-bold">Explore</p>
           <ul className="mt-4 space-y-2.5 text-[15px] text-white/70">
             {links.map((l) => (
               <li key={l.href}>
@@ -44,7 +44,7 @@ export default function Footer() {
         </nav>
 
         <div>
-          <p className="font-semibold">Contact</p>
+          <p className="font-display text-[18px] font-bold">Contact</p>
           <ul className="mt-4 space-y-2.5 text-[15px] text-white/70">
             <li>
               <a href={`mailto:${CONTACT_EMAIL}`} className="hover:text-white">

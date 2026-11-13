@@ -52,26 +52,26 @@ export default function Contact() {
   }
 
   const field =
-    "w-full rounded-[10px] border border-line bg-white px-4 py-3 text-base text-ink outline-none transition placeholder:text-muted/60 focus:border-ink";
+    "w-full rounded-[8px] border-2 border-ink/25 bg-white px-4 py-3 text-[17px] text-ink outline-none transition placeholder:text-muted/60 focus:border-ink";
 
   return (
-    <section id="contact" className="scroll-mt-20 py-20 sm:py-24">
+    <section id="contact" className="bench scroll-mt-20 border-t-[3px] border-ink py-20 sm:py-24">
       <div className="container-wide grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
         <div className="max-w-[46ch]">
-          <h2 className="text-[30px] font-bold leading-[1.15] tracking-[-0.02em] sm:text-[38px]">
+          <h2 className="font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[48px]">
             Book a trial class
           </h2>
-          <p className="mt-4 text-[17px] leading-7 text-muted">
+          <p className="mt-4 text-[18px] leading-[1.6] text-muted">
             Tell us a little about your child and what they're curious about. We'll get back to you
             with a suitable class and the next steps.
           </p>
-          <p className="mt-6 text-[17px] leading-7 text-muted">
+          <p className="mt-6 text-[18px] leading-[1.6] text-muted">
             Not sure whether software or robotics is the right fit? That's fine. Pick “Both” and
             we'll work it out together.
           </p>
 
-          <div className="mt-10 border-t border-line pt-6 text-[16px] leading-7">
-            <p className="font-semibold">Prefer to talk first?</p>
+          <div className="mt-10 border-t-2 border-ink pt-6 text-[17px] leading-[1.6]">
+            <p className="font-hand text-[22px] font-bold text-pink">Prefer to talk first?</p>
             <p className="text-muted">
               WhatsApp us on{" "}
               <a href="https://wa.me/254748098387" className="font-semibold text-ink underline underline-offset-4">
@@ -86,11 +86,11 @@ export default function Contact() {
           </div>
         </div>
 
-        <div className="rounded-[20px] border border-line bg-mist/50 p-6 sm:p-9">
+        <div className="relative rounded-[6px] border-2 border-ink bg-white p-6 shadow-press sm:p-9">
           {sent ? (
             <div className="flex min-h-[420px] flex-col justify-center" role="status">
-              <h3 className="text-2xl font-bold">Thanks, we've got your message.</h3>
-              <p className="mt-3 max-w-[48ch] text-[17px] leading-7 text-muted">
+              <h3 className="font-display text-[28px] font-extrabold">Thanks, we've got your message.</h3>
+              <p className="mt-3 max-w-[48ch] text-[18px] leading-[1.6] text-muted">
                 We'll look through the details and get back to you by email with the next steps.
               </p>
               <button
@@ -111,13 +111,13 @@ export default function Contact() {
 
               <div className="grid gap-6 sm:grid-cols-2">
                 <div>
-                  <label htmlFor="name" className="mb-2 block text-[15px] font-semibold">
+                  <label htmlFor="name" className="mb-2 block text-[15px] font-bold">
                     Your name
                   </label>
                   <input id="name" required name="name" type="text" autoComplete="name" className={field} />
                 </div>
                 <div>
-                  <label htmlFor="email" className="mb-2 block text-[15px] font-semibold">
+                  <label htmlFor="email" className="mb-2 block text-[15px] font-bold">
                     Email
                   </label>
                   <input id="email" required name="email" type="email" autoComplete="email" className={field} />
@@ -125,7 +125,7 @@ export default function Contact() {
               </div>
 
               <fieldset>
-                <legend className="mb-2 text-[15px] font-semibold">What is your child interested in?</legend>
+                <legend className="mb-2 text-[15px] font-bold">What is your child interested in?</legend>
                 <div className="flex flex-wrap gap-2">
                   {interests.map((item) => {
                     const selected = interest === item;
@@ -135,8 +135,8 @@ export default function Contact() {
                         type="button"
                         aria-pressed={selected}
                         onClick={() => setInterest(item)}
-                        className={`rounded-[10px] border px-4 py-2.5 text-[15px] font-semibold transition-colors ${
-                          selected ? "border-ink bg-ink text-white" : "border-line bg-white text-ink hover:border-ink/40"
+                        className={`rounded-full border-2 px-4 py-2 text-[15px] font-bold transition-colors ${
+                          selected ? "border-ink bg-ink text-white" : "border-ink/25 bg-white text-ink hover:border-ink"
                         }`}
                       >
                         {item}
@@ -149,7 +149,7 @@ export default function Contact() {
               </fieldset>
 
               <div>
-                <label htmlFor="age" className="mb-2 block text-[15px] font-semibold">
+                <label htmlFor="age" className="mb-2 block text-[15px] font-bold">
                   Child's age
                 </label>
                 <select id="age" required name="age" defaultValue="" className={field}>
@@ -164,7 +164,7 @@ export default function Contact() {
               </div>
 
               <div>
-                <label htmlFor="message" className="mb-2 block text-[15px] font-semibold">
+                <label htmlFor="message" className="mb-2 block text-[15px] font-bold">
                   Anything else we should know? <span className="font-normal text-muted">(optional)</span>
                 </label>
                 <textarea
@@ -186,7 +186,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={status === "sending"}
-                className="w-full rounded-xl bg-pink px-6 py-4 font-semibold text-white transition-colors hover:bg-ink disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
+                className="w-full rounded-[10px] bg-yellow px-7 py-4 text-[17px] font-bold text-ink shadow-press transition-transform hover:-translate-y-0.5 active:translate-y-0.5 active:shadow-none disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
               >
                 {status === "sending" ? "Sending…" : "Send enquiry"}
               </button>

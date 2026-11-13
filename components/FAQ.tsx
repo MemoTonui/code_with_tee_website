@@ -30,13 +30,13 @@ export const faqs = [
 
 export default function FAQ() {
   return (
-    <section id="faq" className="scroll-mt-20 bg-mist py-20 sm:py-24">
+    <section id="faq" className="paper scroll-mt-20 py-20 sm:py-24">
       <div className="container-wide grid gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-16">
         <div>
-          <h2 className="text-[30px] font-bold leading-[1.15] tracking-[-0.02em] sm:text-[38px]">
+          <h2 className="font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[48px]">
             Questions parents ask
           </h2>
-          <p className="mt-4 max-w-[36ch] text-[17px] leading-7 text-muted">
+          <p className="mt-4 max-w-[30ch] text-[18px] leading-[1.6] text-muted">
             Something else on your mind? Ask us on{" "}
             <a href="https://wa.me/254748098387" className="font-semibold text-ink underline underline-offset-4">
               WhatsApp
@@ -45,19 +45,19 @@ export default function FAQ() {
           </p>
         </div>
 
-        <div className="divide-y divide-line rounded-[20px] bg-white px-6 sm:px-8">
+        <div className="divide-y-2 divide-line rounded-[6px] border-2 border-ink bg-white px-6 shadow-press sm:px-8">
           {faqs.map((faq) => (
             <details key={faq.question} className="group py-5">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-[17px] font-semibold">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-[18px] font-bold">
                 <span>{faq.question}</span>
                 <ChevronDown
                   size={20}
                   strokeWidth={2.25}
                   aria-hidden="true"
-                  className="shrink-0 text-muted transition-transform duration-200 group-open:rotate-180"
+                  className="shrink-0 text-ink transition-transform duration-200 group-open:rotate-180"
                 />
               </summary>
-              <p className="mt-3 max-w-[62ch] pr-8 text-[16px] leading-7 text-muted">{faq.answer}</p>
+              <p className="mt-3 max-w-[62ch] pr-8 text-[17px] leading-[1.6] text-muted">{faq.answer}</p>
             </details>
           ))}
         </div>
