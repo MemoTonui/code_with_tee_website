@@ -1,6 +1,6 @@
 import { ChevronDown } from "lucide-react";
 
-const faqs = [
+export const faqs = [
   {
     question: "What ages does LSR teach?",
     answer:
@@ -30,41 +30,34 @@ const faqs = [
 
 export default function FAQ() {
   return (
-    <section className="bg-white py-16 lg:py-24">
-      <div className="container-wide grid gap-12 lg:grid-cols-[0.7fr_1.3fr]">
-        {/* Heading */}
+    <section id="faq" className="scroll-mt-20 bg-mist py-20 sm:py-24">
+      <div className="container-wide grid gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-16">
         <div>
-          <p className="text-xs font-black uppercase tracking-[0.2em] text-pink">
-            Questions
-          </p>
-
-          <h2 className="mt-5 text-4xl font-black tracking-[-0.04em] sm:text-5xl">
-            Before you start.
+          <h2 className="text-[30px] font-bold leading-[1.15] tracking-[-0.02em] sm:text-[38px]">
+            Questions parents ask
           </h2>
+          <p className="mt-4 max-w-[36ch] text-[17px] leading-7 text-muted">
+            Something else on your mind? Ask us on{" "}
+            <a href="https://wa.me/254748098387" className="font-semibold text-ink underline underline-offset-4">
+              WhatsApp
+            </a>
+            .
+          </p>
         </div>
 
-        {/* FAQs */}
-        <div className="space-y-3">
+        <div className="divide-y divide-line rounded-[20px] bg-white px-6 sm:px-8">
           {faqs.map((faq) => (
-            <details
-              key={faq.question}
-              className="group rounded-2xl bg-slate-50/50 px-6 py-5 transition-colors "
-            >
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-lg font-bold">
+            <details key={faq.question} className="group py-5">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-[17px] font-semibold">
                 <span>{faq.question}</span>
-
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white">
-                  <ChevronDown
-                    size={20}
-                    strokeWidth={2.5}
-                    className="transition-transform duration-200 group-open:rotate-180"
-                  />
-                </span>
+                <ChevronDown
+                  size={20}
+                  strokeWidth={2.25}
+                  aria-hidden="true"
+                  className="shrink-0 text-muted transition-transform duration-200 group-open:rotate-180"
+                />
               </summary>
-
-              <p className="mt-4 max-w-2xl pr-12 leading-7 text-ink/60 ">
-                {faq.answer}
-              </p>
+              <p className="mt-3 max-w-[62ch] pr-8 text-[16px] leading-7 text-muted">{faq.answer}</p>
             </details>
           ))}
         </div>

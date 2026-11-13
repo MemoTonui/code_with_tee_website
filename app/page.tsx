@@ -12,14 +12,15 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import Intro from "@/components/Intro";
 import SoftwareEngineering from "@/components/SoftwareEngineering";
-import Robotics from "@/components/Robotics";
-import FAQ from "@/components/FAQ";
-import HowWeWork from "@/components/HowWeWork";
+import FAQ, { faqs } from "@/components/FAQ";
+import { JsonLd, faqSchema } from "@/components/seo/JsonLd";
 import Learning from "@/components/Learning";
 
 export default function Home() {
   return (
     <>
+      <JsonLd data={faqSchema(faqs.map((f) => ({ q: f.question, a: f.answer })))} />
+
       <Header />
 
       <main>
@@ -29,11 +30,7 @@ export default function Home() {
 
         <SoftwareEngineering />
 
-        <Robotics />
-
         <Learning />
-
-        <HowWeWork />
 
         <Projects />
 

@@ -16,6 +16,9 @@ const config: Config = {
         blue: "#DCEBFF",
         teal: "#61C4CC",
         dark: "#17233C",
+        muted: "#56607A",
+        mist: "#EEF3F7",
+        line: "#E3E8EF",
       },
       boxShadow: {
         card: "0 12px 30px rgba(43,36,85,.08)"

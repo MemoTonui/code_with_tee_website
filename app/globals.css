@@ -20,13 +20,25 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  background: var(--cream);
+  background: #fff;
   color: var(--navy);
   font-family: var(--font-poppins), sans-serif;
 }
 .container-wide {
-  width: min(1180px, calc(100% - 40px));
+  width: min(1200px, calc(100% - 32px));
   margin-inline: auto;
+}
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 3px solid #E91E63;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
 .hand-drawn {

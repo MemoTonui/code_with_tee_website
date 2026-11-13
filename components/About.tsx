@@ -1,99 +1,40 @@
-import linda from "@/app/images/linda.jpg";
+import Image from "next/image";
+import teePhoto from "@/app/images/linda.jpg";
 
 export default function About() {
   return (
-    <section
-      id="about"
-      className="relative overflow-hidden bg-slate-50/20 py-20 sm:py-28"
-    >
-      {/* Soft background details */}
-      <div className="absolute -left-32 top-24 h-80 w-80 rounded-full bg-pink/5 blur-3xl" />
-      <div className="absolute -right-20 bottom-0 h-96 w-96 rounded-full bg-teal/5 blur-3xl" />
+    <section id="about" className="scroll-mt-20 py-20 sm:py-24">
+      <div className="container-wide">
+        <h2 className="max-w-[640px] text-[30px] font-bold leading-[1.15] tracking-[-0.02em] sm:text-[38px]">
+          Who teaches your child
+        </h2>
 
-      <div className="container-wide grid items-center gap-16 lg:grid-cols-[1fr_0.95fr] lg:gap-20">
-
-        {/* =========================================================
-            CONTENT
-        ========================================================= */}
-        <div className="relative z-10">
-
-          <p className="mb-5 text-xs font-bold uppercase tracking-[0.2em] text-pink">
-            About Tee
-          </p>
-
-          <h2
-            className="
-              max-w-xl
-              text-4xl
-              font-black
-              leading-[0.95]
-              tracking-[-0.04em]
-              text-ink
-              sm:text-6xl
-              lg:text-7xl
-            "
-          >
-            I'm a software engineer.
-            <span className="block text-pink">
-              I also love teaching.
-            </span>
-          </h2>
-
-          <div className="mt-8 max-w-xl space-y-5 text-base leading-7 text-ink/70 sm:text-lg sm:leading-8">
-            <p>
-              I've spent years building software, solving problems, and
-              figuring out how technology works behind the scenes.
-            </p>
-
-            <p>
-              But one of my favourite things is seeing that moment when
-              something finally clicks, especially when I get to help someone
-              else get there.
-            </p>
-
-            <p>
-              That's why I created LSR: a space where children and teenagers
-              can explore technology, ask questions, make mistakes, and build
-              things without feeling like they need to know everything first.
-            </p>
-          </div>
-        </div>
-
-        {/* =========================================================
-            IMAGE
-        ========================================================= */}
-        <div className="relative mx-auto w-full max-w-[520px]">
-
-          {/* Organic shape */}
-          <div
-            className="
-              absolute
-              inset-5
-              rounded-[45%_55%_58%_42%/42%_56%_44%_58%]
-              bg-mint
-            "
+        <div className="mt-12 grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+          <Image
+            src={teePhoto}
+            alt="Tee, founder of LSR, working on an electronics project"
+            sizes="(min-width: 1024px) 520px, 100vw"
+            className="aspect-[4/3] w-full rounded-[20px] object-cover object-[50%_30%]"
           />
 
-
-          {/* Photo */}
-          <div
-            className="
-              relative
-              overflow-hidden
-              rounded-[22px]
-              border-[6px]
-              border-white
-              shadow-[0_18px_50px_rgba(0,0,0,.15)]
-            "
-          >
-            <img
-              src={linda.src}
-              alt="Tee teaching children"
-              className="aspect-[3.5/5] w-full object-cover"
-            />
+          <div className="max-w-[58ch]">
+            <h3 className="text-2xl font-bold">Tee, founder of LSR</h3>
+            <div className="mt-4 space-y-4 text-[17px] leading-7 text-muted">
+              <p>
+                I'm a software engineer. I've spent years building software, solving problems and
+                figuring out how technology works behind the scenes.
+              </p>
+              <p>
+                One of my favourite things is the moment something finally clicks, especially when
+                I get to help someone else get there.
+              </p>
+              <p>
+                That's why I started LSR: a place where children and teenagers can explore
+                technology, ask questions, make mistakes and build things without feeling they need
+                to know everything first.
+              </p>
+            </div>
           </div>
-
-         
         </div>
       </div>
     </section>
