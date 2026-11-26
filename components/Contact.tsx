@@ -4,14 +4,21 @@ import { FormEvent, useState } from "react";
 
 const interests = [
   "Holiday bootcamp",
-  "School or organisation partnership",
+  "School partnership",
   "One-on-one mentorship",
+  "Other",
 ];
 
 type Status = "idle" | "sending" | "error";
 
-export default function Contact() {
-  const [interest, setInterest] = useState("");
+export default function Contact({
+  defaultInterest = "",
+  title = "Get in touch",
+}: {
+  defaultInterest?: string;
+  title?: string;
+}) {
+  const [interest, setInterest] = useState(defaultInterest);
   const [sent, setSent] = useState(false);
   const [status, setStatus] = useState<Status>("idle");
   const [errorMessage, setErrorMessage] = useState("");
@@ -59,7 +66,7 @@ export default function Contact() {
       <div className="container-wide grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
         <div className="max-w-[46ch]">
           <h2 className="font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[48px]">
-            Get in touch
+            {title}
           </h2>
           <p className="mt-4 text-[18px] leading-[1.6] text-muted">
             Looking for a holiday bootcamp place, a partnership for your school or organisation, or

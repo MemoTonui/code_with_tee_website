@@ -7,7 +7,7 @@ import lsrLogo from "@/app/images/lsr-logo.png";
 
 const links = [
   { label: "Bootcamps", href: "/bootcamps" },
-  { label: "For schools", href: "/for-schools" },
+  { label: "For schools", href: "/#schools" },
   { label: "What they learn", href: "/#software" },
   { label: "About us", href: "/#about" },
   { label: "FAQ", href: "/#faq" },
@@ -32,10 +32,10 @@ export default function Header() {
         </nav>
 
         <a
-          href="/#contact"
+          href="/bootcamps"
           className="hidden rounded-[10px] bg-ink px-5 py-3 text-[16px] font-bold text-white transition-colors hover:bg-pink lg:inline-block"
         >
-          Join a bootcamp
+          Join the December bootcamp
         </a>
 
         <button
@@ -58,11 +58,11 @@ export default function Header() {
               </a>
             ))}
             <a
-              href="/#contact"
+              href="/bootcamps"
               onClick={() => setOpen(false)}
               className="mb-2 mt-3 rounded-[10px] bg-yellow px-6 py-3.5 text-center font-bold text-ink shadow-soft"
             >
-              Join a holiday bootcamp
+              Join the December bootcamp
             </a>
           </nav>
         </div>

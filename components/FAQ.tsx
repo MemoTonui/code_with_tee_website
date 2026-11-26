@@ -12,6 +12,11 @@ export const faqs = [
       "No. We don't run walk-in classes. We run bootcamps during the school holidays, teach inside schools and organisations, and offer one-on-one sessions.",
   },
   {
+    question: "How does a school partnership work?",
+    answer:
+      "After a short call, we send a proposal with options and pricing: an after-school club, a bootcamp at your school, or training for your teachers.",
+  },
+  {
     question: "What ages does LSR teach?",
     answer:
       "LSR teaches children and teenagers from 6 to 18 years old.",

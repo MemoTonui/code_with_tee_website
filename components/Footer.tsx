@@ -9,9 +9,9 @@ const WHATSAPP_MESSAGE = "Hi LSR, I'd like to know more about your programmes.";
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
 
 const links = [
-  { label: "Software", href: "/#software" },
-  { label: "Robotics", href: "/#robotics" },
-  { label: "By age", href: "/#learning" },
+  { label: "Holiday bootcamps", href: "/bootcamps" },
+  { label: "For schools", href: "/#schools" },
+  { label: "What they learn", href: "/#software" },
   { label: "About us", href: "/#about" },
   { label: "Coding classes for kids", href: "/coding-classes-for-kids-nairobi" },
 ];

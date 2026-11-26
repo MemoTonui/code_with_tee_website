@@ -19,13 +19,13 @@ export default function Hero() {
 
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
             <a
-              href="#contact"
+              href="/bootcamps"
               className="rounded-[10px] bg-yellow px-6 py-3.5 text-[17px] font-bold text-ink shadow-soft transition-transform hover:-translate-y-0.5 "
             >
               Join a holiday bootcamp
             </a>
-            <a href="#partnerships" className="text-[17px] font-bold underline underline-offset-[6px]">
-              Schools: partner with us
+            <a href="#schools" className="text-[17px] font-bold underline underline-offset-[6px]">
+              Schools: request a proposal
             </a>
           </div>
 

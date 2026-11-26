@@ -2,10 +2,12 @@ import Image from "next/image";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Tbc from "@/components/Tbc";
+import Contact from "@/components/Contact";
 import { pageMetadata } from "@/app/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema } from "@/components/seo/JsonLd";
-import classPhoto from "@/app/images/linda1.jpg";
-import benchPhoto from "@/app/images/linda.jpg";
+import teePhoto from "@/app/images/linda.jpg";
+import alfredPhoto from "@/app/images/alfie.jpg";
+import benchPhoto from "@/app/images/linda-teaching.jpg";
 
 const path = "/bootcamps";
 
@@ -36,12 +38,16 @@ const faqs = [
     a: "No. The bootcamp starts from the basics. Learners who already code get extra challenges.",
   },
   {
-    q: "What happens after the bootcamp?",
-    a: "Bootcamp learners can join Alumni Saturdays: one Saturday a month during term to keep building.",
-  },
-  {
     q: "How do I pay?",
     a: "By M-Pesa once your place is confirmed. We'll send the details when you book.",
+  },
+  {
+    q: "What are the drop-off and pick-up times?",
+    a: "DROPOFF",
+  },
+  {
+    q: "What if my child misses a day?",
+    a: "MISSDAY",
   },
 ];
 
@@ -54,7 +60,7 @@ export default function BootcampsPage() {
             { name: "Home", path: "/" },
             { name: "Holiday bootcamps", path },
           ]),
-          faqSchema(faqs),
+          faqSchema(faqs.filter((f) => f.a !== "DROPOFF" && f.a !== "MISSDAY")),
         ]}
       />
       <Header />
@@ -97,7 +103,7 @@ export default function BootcampsPage() {
 
               <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
                 <a
-                  href="/#contact"
+                  href="#book"
                   className="rounded-[10px] bg-yellow px-6 py-3.5 text-[17px] font-bold text-ink shadow-soft transition-transform hover:-translate-y-0.5"
                 >
                   Book a place
@@ -124,10 +130,10 @@ export default function BootcampsPage() {
                 <span className="tape -top-3.5 left-[44%] -rotate-[4deg]" aria-hidden="true" />
                 <Image
                   src={benchPhoto}
-                  alt="Wiring up an electronics project at an LSR session"
+                  alt="Linda helping learners with a project at an LSR session"
                   priority
                   sizes="(min-width: 1024px) 560px, 92vw"
-                  className="block aspect-[4/3] w-full object-cover object-[50%_30%]"
+                  className="block aspect-[4/3] w-full object-cover"
                 />
               </div>
             </div>
@@ -163,7 +169,7 @@ export default function BootcampsPage() {
           </div>
         </section>
 
-        {/* Included + after */}
+        {/* Included + what to bring */}
         <section className="bench py-20 sm:py-24">
           <div className="container-wide grid gap-12 lg:grid-cols-2 lg:gap-16">
             <div>
@@ -180,28 +186,53 @@ export default function BootcampsPage() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-6 text-[16px] text-muted">
-                What to bring: <Tbc>laptop or not, lunch or provided</Tbc>
-              </p>
             </div>
-
-            <div className="rounded-[6px] border border-ink/10 bg-white p-7 shadow-soft sm:p-8">
-              <div className="print relative mb-6 -rotate-[1.2deg] p-2">
-                <span className="tape -top-3 right-8 rotate-[5deg]" aria-hidden="true" />
-                <Image
-                  src={classPhoto}
-                  alt="Young learners working on computers at an LSR session"
-                  sizes="(min-width: 1024px) 520px, 92vw"
-                  className="block aspect-[16/9] w-full object-cover"
-                />
-              </div>
-              <p className="font-hand text-[22px] font-bold text-teal">after the bootcamp</p>
-              <h3 className="font-display text-[28px] font-extrabold leading-tight">Alumni Saturdays</h3>
+            <div className="self-start rounded-[6px] border border-ink/10 bg-white p-7 shadow-soft sm:p-8">
+              <h2 className="font-display text-[26px] font-extrabold">What to bring</h2>
               <p className="mt-3 text-[17px] leading-[1.6] text-muted">
-                One Saturday a month during term, bootcamp learners come back to build something new
-                and show what they've made at home. It keeps them going until the next holiday.
+                <Tbc>laptop or not, lunch or provided, anything else</Tbc>
+              </p>
+              <h2 className="mt-8 font-display text-[26px] font-extrabold">After the bootcamp</h2>
+              <p className="mt-3 text-[17px] leading-[1.6] text-muted">
+                Learners who want to keep going can book{" "}
+                <a href="/#mentorship" className="font-bold text-ink underline underline-offset-4">
+                  one-on-one mentorship
+                </a>
+                . We'll also let you know when the next holiday bootcamp opens.
               </p>
             </div>
+          </div>
+        </section>
+
+        {/* Who teaches */}
+        <section className="bench py-20 sm:py-24">
+          <div className="container-wide">
+            <h2 className="font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[44px]">
+              Who teaches
+            </h2>
+            <div className="mt-10 grid gap-8 md:grid-cols-2">
+              <div className="flex items-center gap-5">
+                <div className="print w-[120px] shrink-0 -rotate-[2deg] p-1.5">
+                  <Image src={teePhoto} alt="Linda Tonui" sizes="120px" className="block aspect-square w-full object-cover object-[50%_30%]" />
+                </div>
+                <div>
+                  <h3 className="font-display text-[22px] font-bold">Linda Tonui</h3>
+                  <p className="text-[16px] leading-[1.55] text-muted">Founder and software engineer. Leads the coding and the app.</p>
+                </div>
+              </div>
+              <div className="flex items-center gap-5">
+                <div className="print w-[120px] shrink-0 rotate-[2deg] p-1.5">
+                  <Image src={alfredPhoto} alt="Alfred Mboya" sizes="120px" className="block aspect-square w-full object-cover object-[50%_18%]" />
+                </div>
+                <div>
+                  <h3 className="font-display text-[22px] font-bold">Alfred Mboya</h3>
+                  <p className="text-[16px] leading-[1.55] text-muted">Robotics trainer with over eight years' experience. Leads the electronics.</p>
+                </div>
+              </div>
+            </div>
+            <a href="/#about" className="mt-8 inline-block text-[16px] font-bold underline underline-offset-[6px]">
+              More about us
+            </a>
           </div>
         </section>
 
@@ -213,14 +244,21 @@ export default function BootcampsPage() {
             </h2>
             <div className="divide-y divide-line rounded-[6px] border border-ink/10 bg-white px-6 shadow-soft sm:px-8">
               {faqs.map((f) => (
-                <details key={f.q} className="group py-5" open>
-                  <summary className="cursor-pointer list-none text-[18px] font-bold">{f.q}</summary>
-                  <p className="mt-2 text-[17px] leading-[1.6] text-muted">{f.a}</p>
-                </details>
+                <div key={f.q} className="py-5">
+                  <h3 className="text-[18px] font-bold">{f.q}</h3>
+                  <p className="mt-2 text-[17px] leading-[1.6] text-muted">
+                    {f.a === "DROPOFF" ? <Tbc>times</Tbc> : f.a === "MISSDAY" ? <Tbc>your policy</Tbc> : f.a}
+                  </p>
+                </div>
               ))}
             </div>
           </div>
         </section>
+
+        {/* Booking */}
+        <div id="book" className="scroll-mt-20">
+          <Contact defaultInterest="Holiday bootcamp" title="Book a place" />
+        </div>
       </main>
       <Footer />
     </>

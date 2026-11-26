@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: "Do you teach in schools?",
-    a: "Yes. We run coding and robotics programmes for schools as after-school clubs or timetabled lessons. See our school partnerships page.",
+    a: "Yes. We run coding and robotics programmes for schools as after-school clubs or timetabled lessons. See the schools section on our homepage.",
   },
   {
     q: "How do I enrol?",
@@ -91,7 +91,7 @@ export default function Page() {
           <Link href="/#contact" className="rounded-[10px] bg-yellow px-6 py-3.5 font-bold text-ink shadow-soft">
             Join a holiday bootcamp
           </Link>
-          <Link href="/#partnerships" className="px-2 py-3 font-semibold underline underline-offset-4">
+          <Link href="/#schools" className="px-2 py-3 font-semibold underline underline-offset-4">
             Schools: partner with us
           </Link>
         </div>

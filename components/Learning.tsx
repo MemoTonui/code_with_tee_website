@@ -29,9 +29,9 @@ const marks = ["6", "9", "13", "16", "18"];
 
 export default function Learning() {
   return (
-    <section id="learning" className="bench scroll-mt-20 py-20 sm:py-24">
+    <section id="learning" className="paper scroll-mt-20 pb-20 pt-4 sm:pb-24">
       <div className="container-wide">
-        <h2 className="max-w-[40rem] font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[48px]">
+        <h2 className="max-w-[40rem] font-display text-[26px] font-extrabold leading-[1.1] sm:text-[32px]">
           What your child works on, from 6 to 18
         </h2>
         <p className="mt-4 max-w-[38rem] text-[18px] leading-[1.6] text-muted">
