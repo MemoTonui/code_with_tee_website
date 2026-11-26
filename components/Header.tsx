@@ -6,9 +6,9 @@ import { Menu, X } from "lucide-react";
 import lsrLogo from "@/app/images/lsr-logo.png";
 
 const links = [
-  { label: "Ways to learn", href: "/#ways" },
+  { label: "Bootcamps", href: "/bootcamps" },
+  { label: "For schools", href: "/for-schools" },
   { label: "What they learn", href: "/#software" },
-  { label: "By age", href: "/#learning" },
   { label: "About us", href: "/#about" },
   { label: "FAQ", href: "/#faq" },
 ];
