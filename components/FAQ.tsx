@@ -2,6 +2,16 @@ import { ChevronDown } from "lucide-react";
 
 export const faqs = [
   {
+    question: "How can my child learn with LSR?",
+    answer:
+      "Through a holiday bootcamp, through their school or an organisation that partners with us, or with one-on-one mentorship. Get in touch and we'll tell you what's coming up.",
+  },
+  {
+    question: "Do you have a learning centre?",
+    answer:
+      "No. We don't run walk-in classes. We run bootcamps during the school holidays, teach inside schools and organisations, and offer one-on-one sessions.",
+  },
+  {
     question: "What ages does LSR teach?",
     answer:
       "LSR teaches children and teenagers from 6 to 18 years old.",

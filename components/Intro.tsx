@@ -21,12 +21,12 @@ const steps = [
 
 export default function Intro() {
   return (
-    <section id="how-it-works" className="paper scroll-mt-20 py-20 sm:py-24">
+    <section id="how-it-works" className="bench scroll-mt-20 py-20 sm:py-24">
       <div className="container-wide">
         <div className="grid items-end gap-10 lg:grid-cols-[1fr_1fr] lg:gap-16">
           <div>
             <h2 className="font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[48px]">
-              What happens in a class
+              What happens in a session
             </h2>
             <p className="mt-4 max-w-[36rem] text-[18px] leading-[1.6] text-muted">
               Students don't spend their sessions copying code off a screen. They make things, ask

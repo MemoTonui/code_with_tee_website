@@ -5,8 +5,8 @@ import { buildContactEmail } from "../../../app/lib/contact-email";
 // Nodemailer needs the Node.js runtime (not Edge)
 export const runtime = "nodejs";
 
-const INTERESTS = ["Software Engineering", "Robotics", "Both"];
-const AGES = ["6-8", "9-12", "13-15", "16-18"];
+const INTERESTS = ["Holiday bootcamp", "School or organisation partnership", "One-on-one mentorship"];
+const AGES = ["6-8", "9-12", "13-15", "16-18", "various"];
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export async function POST(req: Request) {

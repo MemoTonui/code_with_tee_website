@@ -16,10 +16,10 @@ type Person = {
 
 const team: Person[] = [
   {
-    name: "Tee",
+    name: "Linda Tonui",
     role: "founder",
     photo: teePhoto,
-    alt: "Tee, founder of LSR, working on an electronics project",
+    alt: "Linda Tonui, founder of LSR, working on an electronics project",
     position: "object-[50%_30%]",
     tilt: "-rotate-[1.5deg]",
     tape: "left-8 -rotate-[6deg]",

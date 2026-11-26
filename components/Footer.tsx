@@ -5,7 +5,7 @@ const CONTACT_EMAIL = "info@lsr.co.ke";
 
 const WHATSAPP_NUMBER = "254748098387";
 const WHATSAPP_DISPLAY = "+254 748 098 387";
-const WHATSAPP_MESSAGE = "Hi LSR, I'd like to know more about your classes.";
+const WHATSAPP_MESSAGE = "Hi LSR, I'd like to know more about your programmes.";
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
 
 const links = [
@@ -25,8 +25,8 @@ export default function Footer() {
             <Image src={lsrLogo} alt="LSR — Learn. Solve. Repeat." className="h-auto w-[130px]" />
           </div>
           <p className="mt-5 max-w-[38ch] text-[15px] leading-6 text-white/70">
-            Software engineering and robotics classes for children and teenagers aged 6–18 in
-            Nairobi.
+            Software engineering and robotics for children and teenagers aged 6–18 in Nairobi,
+            through holiday bootcamps, partnerships and one-on-one mentorship.
           </p>
         </div>
 

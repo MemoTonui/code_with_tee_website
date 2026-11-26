@@ -22,10 +22,10 @@ export default function Hero() {
               href="#contact"
               className="rounded-[10px] bg-yellow px-6 py-3.5 text-[17px] font-bold text-ink shadow-soft transition-transform hover:-translate-y-0.5 "
             >
-              Book a trial class
+              Join a holiday bootcamp
             </a>
-            <a href="#learning" className="text-[17px] font-bold underline underline-offset-[6px]">
-              See what they learn at each age
+            <a href="#partnerships" className="text-[17px] font-bold underline underline-offset-[6px]">
+              Schools: partner with us
             </a>
           </div>
 
@@ -47,7 +47,7 @@ export default function Hero() {
             <span className="tape -top-3.5 left-[44%] -rotate-[4deg]" aria-hidden="true" />
             <Image
               src={classPhoto}
-              alt="Tee helping a group of children with a coding exercise in an LSR class in Nairobi"
+              alt="Linda helping a group of children with a coding exercise in an LSR class in Nairobi"
               priority
               sizes="(min-width: 1024px) 560px, 92vw"
               className="block aspect-[4/3] w-full object-cover"

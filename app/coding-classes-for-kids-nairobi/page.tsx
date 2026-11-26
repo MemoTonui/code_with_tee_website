@@ -9,7 +9,7 @@ const path = "/coding-classes-for-kids-nairobi";
 export const metadata = pageMetadata({
   title: "Coding Classes for Kids in Nairobi (Ages 6–18)",
   description:
-    "Hands-on coding classes for kids and teens in Nairobi. Learners build real games, apps and robots while growing problem-solving skills aligned with CBC. Book a trial class.",
+    "Hands-on coding classes for kids and teens in Nairobi. Learners build real games, apps and robots while growing problem-solving skills aligned with CBC. Join a holiday bootcamp.",
   path,
 });
 
@@ -32,7 +32,7 @@ const faqs = [
   },
   {
     q: "How do I enrol?",
-    a: "Contact us to book a trial class. We'll place your child in a group that matches their age and experience.",
+    a: "Get in touch through the form or on WhatsApp. We'll tell you about the next holiday bootcamp, or set up school, organisation or one-on-one sessions.",
   },
 ];
 
@@ -89,10 +89,10 @@ export default function Page() {
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <Link href="/#contact" className="rounded-[10px] bg-yellow px-6 py-3.5 font-bold text-ink shadow-soft">
-            Book a trial class
+            Join a holiday bootcamp
           </Link>
-          <Link href="/#contact" className="px-2 py-3 font-semibold underline underline-offset-4">
-            For schools
+          <Link href="/#partnerships" className="px-2 py-3 font-semibold underline underline-offset-4">
+            Schools: partner with us
           </Link>
         </div>
       </section>
@@ -107,7 +107,7 @@ export default function Page() {
         </p>
         <ul className="mt-6 grid gap-4 md:grid-cols-3">
           <li><strong>Project-based.</strong> Kids learn by building, not memorising.</li>
-          <li><strong>Small groups.</strong> Every learner gets attention and support.</li>
+          <li><strong>Hands-on.</strong> Every session ends with something they made.</li>
           <li><strong>CBC-friendly.</strong> Builds the competencies schools now assess.</li>
         </ul>
       </section>
@@ -148,9 +148,9 @@ export default function Page() {
       {/* CTA */}
       <section className="mx-auto max-w-5xl px-4 py-16 text-center">
         <h2 className="font-display text-[34px] font-extrabold tracking-[-0.015em]">Ready to start?</h2>
-        <p className="mt-2">Book a trial class and see what your child can build.</p>
+        <p className="mt-2">Join a holiday bootcamp and see what your child can build.</p>
         <Link href="/#contact" className="mt-6 inline-block rounded-[10px] bg-yellow px-6 py-3.5 font-bold text-ink shadow-soft">
-          Book a trial class
+          Join a holiday bootcamp
         </Link>
       </section>
     </main>

@@ -8,7 +8,7 @@ export const site = {
   email: "info@lsr.co.ke",
   phone: "+254748098387",
   description:
-    "Coding and robotics classes for kids and teens aged 6–18 in Nairobi. Hands-on software engineering and robotics programmes for learners, families and schools.",
+    "Coding and robotics for kids and teens aged 6–18 in Nairobi. Holiday bootcamps, school and organisation partnerships, and one-on-one mentorship in software engineering and robotics.",
   locale: "en_KE",
   address: {
     addressLocality: "Nairobi",

@@ -10,6 +10,7 @@ import About from "@/components/About";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import Intro from "@/components/Intro";
+import Ways from "@/components/Ways";
 import SoftwareEngineering from "@/components/SoftwareEngineering";
 import FAQ, { faqs } from "@/components/FAQ";
 import { JsonLd, faqSchema } from "@/components/seo/JsonLd";
@@ -24,6 +25,8 @@ export default function Home() {
 
       <main>
         <Hero />
+
+        <Ways />
 
         <Intro />
 

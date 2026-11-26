@@ -6,8 +6,8 @@ import { Menu, X } from "lucide-react";
 import lsrLogo from "@/app/images/lsr-logo.png";
 
 const links = [
-  { label: "Software", href: "/#software" },
-  { label: "Robotics", href: "/#robotics" },
+  { label: "Ways to learn", href: "/#ways" },
+  { label: "What they learn", href: "/#software" },
   { label: "By age", href: "/#learning" },
   { label: "About us", href: "/#about" },
   { label: "FAQ", href: "/#faq" },
@@ -35,7 +35,7 @@ export default function Header() {
           href="/#contact"
           className="hidden rounded-[10px] bg-ink px-5 py-3 text-[16px] font-bold text-white transition-colors hover:bg-pink lg:inline-block"
         >
-          Book a trial class
+          Join a bootcamp
         </a>
 
         <button
@@ -62,7 +62,7 @@ export default function Header() {
               onClick={() => setOpen(false)}
               className="mb-2 mt-3 rounded-[10px] bg-yellow px-6 py-3.5 text-center font-bold text-ink shadow-soft"
             >
-              Book a trial class
+              Join a holiday bootcamp
             </a>
           </nav>
         </div>

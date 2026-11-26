@@ -3,9 +3,9 @@
 import { FormEvent, useState } from "react";
 
 const interests = [
-  "Software Engineering",
-  "Robotics",
-  "Both",
+  "Holiday bootcamp",
+  "School or organisation partnership",
+  "One-on-one mentorship",
 ];
 
 type Status = "idle" | "sending" | "error";
@@ -59,15 +59,15 @@ export default function Contact() {
       <div className="container-wide grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
         <div className="max-w-[46ch]">
           <h2 className="font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[48px]">
-            Book a trial class
+            Get in touch
           </h2>
           <p className="mt-4 text-[18px] leading-[1.6] text-muted">
-            Tell us a little about your child and what they're curious about. We'll get back to you
-            with a suitable class and the next steps.
+            Looking for a holiday bootcamp place, a partnership for your school or organisation, or
+            one-on-one mentorship? Tell us a little about it and we'll get back to you with the details.
           </p>
           <p className="mt-6 text-[18px] leading-[1.6] text-muted">
-            Not sure whether software or robotics is the right fit? That's fine. Pick “Both” and
-            we'll work it out together.
+            Not sure whether software or robotics is the right fit? That's fine. Tell us what the
+            learner enjoys and we'll suggest where to start.
           </p>
 
           <div className="mt-10 border-t border-ink/10 pt-6 text-[17px] leading-[1.6]">
@@ -125,7 +125,7 @@ export default function Contact() {
               </div>
 
               <fieldset>
-                <legend className="mb-2 text-[15px] font-bold">What is your child interested in?</legend>
+                <legend className="mb-2 text-[15px] font-bold">What are you enquiring about?</legend>
                 <div className="flex flex-wrap gap-2">
                   {interests.map((item) => {
                     const selected = interest === item;
@@ -150,7 +150,7 @@ export default function Contact() {
 
               <div>
                 <label htmlFor="age" className="mb-2 block text-[15px] font-bold">
-                  Child's age
+                  Learner's age
                 </label>
                 <select id="age" required name="age" defaultValue="" className={field}>
                   <option value="" disabled>
@@ -160,6 +160,7 @@ export default function Contact() {
                   <option value="9-12">9–12</option>
                   <option value="13-15">13–15</option>
                   <option value="16-18">16–18</option>
+                  <option value="various">Various ages (school or group)</option>
                 </select>
               </div>
 
