@@ -1,6 +1,6 @@
 export default function MoreWays() {
   return (
-    <section className="paper py-20 sm:py-24">
+    <section className="bench py-20 sm:py-24">
       <div className="container-wide grid gap-6 md:grid-cols-2">
         <article id="mentorship" className="scroll-mt-24 overflow-hidden rounded-[6px] border border-ink/10 bg-white shadow-soft">
           <div className="h-1.5 bg-teal-logo" aria-hidden="true" />

@@ -9,7 +9,6 @@ import About from "@/components/About";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import Intro from "@/components/Intro";
-import NextBootcamp from "@/components/NextBootcamp";
 import Schools from "@/components/Schools";
 import MoreWays from "@/components/MoreWays";
 import SoftwareEngineering from "@/components/SoftwareEngineering";
@@ -26,8 +25,6 @@ export default function Home() {
 
       <main>
         <Hero />
-
-        <NextBootcamp />
 
         <Intro />
 

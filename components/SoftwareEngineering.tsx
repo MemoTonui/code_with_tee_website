@@ -21,7 +21,7 @@ const subjects = [
 
 export default function SoftwareEngineering() {
   return (
-    <section id="what-they-learn" className="paper scroll-mt-20 pb-12 pt-20 sm:pt-24">
+    <section id="what-they-learn" className="bench scroll-mt-20 pb-12 pt-20 sm:pt-24">
       <div className="container-wide">
         <h2 className="max-w-[40rem] font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[48px]">
           Two subjects, taken separately or together

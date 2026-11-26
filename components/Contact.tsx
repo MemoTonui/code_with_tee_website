@@ -62,7 +62,7 @@ export default function Contact({
     "w-full rounded-[8px] border border-ink/10/25 bg-white px-4 py-3 text-[17px] text-ink outline-none transition placeholder:text-muted/60 focus:border-ink";
 
   return (
-    <section id="contact" className="bench scroll-mt-20 py-20 sm:py-24">
+    <section id="contact" className="paper scroll-mt-20 py-20 sm:py-24">
       <div className="container-wide grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
         <div className="max-w-[46ch]">
           <h2 className="font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[48px]">

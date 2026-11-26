@@ -205,7 +205,7 @@ export default function BootcampsPage() {
         </section>
 
         {/* Who teaches */}
-        <section className="bench py-20 sm:py-24">
+        <section className="paper py-20 sm:py-24">
           <div className="container-wide">
             <h2 className="font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[44px]">
               Who teaches
@@ -237,7 +237,7 @@ export default function BootcampsPage() {
         </section>
 
         {/* FAQ */}
-        <section className="paper py-20 sm:py-24">
+        <section className="bench py-20 sm:py-24">
           <div className="container-wide grid gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-16">
             <h2 className="font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[44px]">
               Bootcamp questions

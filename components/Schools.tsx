@@ -13,7 +13,7 @@ const gets = [
 
 export default function Schools() {
   return (
-    <section id="schools" className="bench scroll-mt-20 py-20 sm:py-24">
+    <section id="schools" className="paper scroll-mt-20 py-20 sm:py-24">
       <div className="container-wide grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
         <div>
           <p className="font-hand text-[24px] font-bold text-pink">for schools and organisations</p>

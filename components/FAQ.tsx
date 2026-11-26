@@ -45,7 +45,7 @@ export const faqs = [
 
 export default function FAQ() {
   return (
-    <section id="faq" className="paper scroll-mt-20 py-20 sm:py-24">
+    <section id="faq" className="bench scroll-mt-20 py-20 sm:py-24">
       <div className="container-wide grid gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-16">
         <div>
           <h2 className="font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[48px]">

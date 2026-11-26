@@ -21,7 +21,7 @@ const steps = [
 
 export default function Intro() {
   return (
-    <section id="how-it-works" className="bench scroll-mt-20 py-20 sm:py-24">
+    <section id="how-it-works" className="paper scroll-mt-20 py-20 sm:py-24">
       <div className="container-wide">
         <div className="grid items-end gap-10 lg:grid-cols-[1fr_1fr] lg:gap-16">
           <div>
