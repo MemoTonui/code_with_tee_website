@@ -14,15 +14,15 @@ const path = "/bootcamps";
 export const metadata = pageMetadata({
   title: "Holiday Coding and Robotics Bootcamps for Kids in Nairobi",
   description:
-    "Hands-on holiday bootcamps in Nairobi. Over four days, learners build one working project from scratch: the circuit, the code and the app that controls it.",
+    "Hands-on holiday coding and robotics bootcamps in Nairobi. Learners build one working project from scratch and find out whether tech is their thing.",
   path,
 });
 
 const days = [
-  { day: "Day 1", title: "Wire it up", body: "Meet the kit. Build the first circuit and make a light, a buzzer and a motor respond." },
-  { day: "Day 2", title: "Code it", body: "Write the program that reads a sensor and decides what the project should do." },
-  { day: "Day 3", title: "Connect a phone", body: "Build a simple phone app and send commands to the project over Bluetooth." },
-  { day: "Day 4", title: "Finish and show", body: "Test, fix, decorate, then show it working to parents at the closing showcase." },
+  { day: "step 1", title: "Wire it up", body: "Meet the kit. Build the first circuit and make a light, a buzzer and a motor respond." },
+  { day: "step 2", title: "Code it", body: "Write the program that reads a sensor and decides what the project should do." },
+  { day: "step 3", title: "Connect a phone", body: "Build a simple phone app and send commands to the project over Bluetooth." },
+  { day: "step 4", title: "Finish and show", body: "Test, fix, decorate, then show it working to parents at the closing showcase." },
 ];
 
 const included = [
@@ -70,22 +70,18 @@ export default function BootcampsPage() {
           <div className="container-wide grid items-center gap-14 pb-24 pt-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:pt-16">
             <div>
               <p className="font-hand text-[24px] font-bold text-pink">next bootcamp: December</p>
-              <h1 className="mt-2 font-display text-[42px] font-extrabold leading-[1] tracking-[-0.02em] sm:text-[60px] lg:text-[68px]">
-                Four days. One project. Built from scratch.
+              <h1 className="mt-2 font-display text-[38px] font-extrabold leading-[1.02] tracking-[-0.02em] sm:text-[52px] lg:text-[56px]">
+                One project, built from scratch. And a chance to find out if tech is their thing.
               </h1>
               <p className="mt-6 max-w-[34rem] text-[19px] leading-[1.6] text-muted sm:text-[20px]">
-                In our holiday bootcamps, learners build one working project from the first day to
-                the last: the circuit, the code and the phone app that controls it.
+                In our holiday bootcamps, learners build one working project from start to finish:
+                the circuit, the code and the phone app that controls it.
               </p>
 
-              <dl className="mt-8 grid max-w-[34rem] grid-cols-2 gap-x-6 gap-y-4 rounded-[6px] border border-ink/10 bg-white p-6 shadow-soft sm:grid-cols-4">
+              <dl className="mt-8 grid max-w-[34rem] grid-cols-2 gap-x-6 gap-y-4 rounded-[6px] border border-ink/10 bg-white p-6 shadow-soft sm:grid-cols-3">
                 <div>
                   <dt className="text-[14px] text-muted">Ages</dt>
                   <dd className="font-display text-[22px] font-extrabold">10–15</dd>
-                </div>
-                <div>
-                  <dt className="text-[14px] text-muted">Length</dt>
-                  <dd className="font-display text-[22px] font-extrabold">4 days</dd>
                 </div>
                 <div>
                   <dt className="text-[14px] text-muted">Dates</dt>
@@ -144,10 +140,11 @@ export default function BootcampsPage() {
         <section className="paper py-20 sm:py-24">
           <div className="container-wide">
             <h2 className="max-w-[40rem] font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[48px]">
-              What they build, day by day
+              How the project comes together
             </h2>
             <p className="mt-4 max-w-[38rem] text-[18px] leading-[1.6] text-muted">
-              Each day adds one layer to the same project, so by the last day it all comes together.
+              Each step adds one layer to the same project, so by the end of the bootcamp it all comes
+              together.
             </p>
             <ol className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
               {days.map((d, i) => (

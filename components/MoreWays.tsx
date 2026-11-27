@@ -26,8 +26,8 @@ export default function MoreWays() {
             <h2 className="font-display text-[28px] font-extrabold leading-tight">LSR Jenga</h2>
             <p className="mt-1 font-hand text-[20px] font-bold text-pink">coming soon</p>
             <p className="mt-3 text-[17px] leading-[1.6] text-muted">
-              A term-long challenge. School and family teams build a software or robotics project,
-              then show it to judges on challenge day.
+              Our newest idea: schools come together, get the materials and compete to build a
+              solution. Think of it as a hackathon for kids.
             </p>
             <a
               href="#contact"
