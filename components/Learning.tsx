@@ -29,7 +29,7 @@ const marks = ["6", "9", "13", "16", "18"];
 
 export default function Learning() {
   return (
-    <section id="learning" className="bench scroll-mt-20 pb-20 pt-4 sm:pb-24">
+    <section id="learning" className="paper scroll-mt-20 pb-20 pt-4 sm:pb-24">
       <div className="container-wide">
         <h2 className="max-w-[40rem] font-display text-[26px] font-extrabold leading-[1.1] sm:text-[32px]">
           What your child works on, from 6 to 18
