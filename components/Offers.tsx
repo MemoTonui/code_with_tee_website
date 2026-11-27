@@ -26,15 +26,6 @@ const offers = [
     band: "bg-ink",
     hookColor: "text-teal",
   },
-  {
-    id: "jenga",
-    name: "LSR Jenga",
-    hook: "Coming soon: schools go head to head.",
-    body: "Teams get the materials, a real problem and a deadline. The best solution wins. A hackathon built for kids.",
-    cta: { label: "Register your school's interest", href: "#contact" },
-    band: "bg-pink",
-    hookColor: "text-pink",
-  },
 ];
 
 export default function Offers() {
@@ -42,14 +33,14 @@ export default function Offers() {
     <section id="offers" className="paper scroll-mt-20 py-20 sm:py-24">
       <div className="container-wide">
         <h2 className="max-w-[40rem] font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.015em] sm:text-[48px]">
-          Four ways to get your child building
+          Three ways to get your child building
         </h2>
         <p className="mt-4 max-w-[40rem] text-[18px] leading-[1.6] text-muted">
           Start one-on-one, spend the holidays at a bootcamp, or bring LSR into your school. Whichever
           way in, they leave with something they made themselves.
         </p>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
+        <div className="mt-12 grid gap-6 lg:grid-cols-3">
           {offers.map((o) => (
             <article
               key={o.id}
