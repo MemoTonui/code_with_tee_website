@@ -1,5 +1,5 @@
 import Image from "next/image";
-import classPhoto from "@/app/images/linda-teaching.jpg";
+import classPhoto from "@/app/images/class-hero.jpg";
 import benchPhoto from "@/app/images/linda1.jpg";
 
 const ticks = ["no experience needed", "software or robotics, or both", "every learner builds something"];
