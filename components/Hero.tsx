@@ -1,5 +1,5 @@
 import Image from "next/image";
-import classPhoto from "@/app/images/linda-teaching.jpg";
+import classPhoto from "@/app/images/lsr-hero-varied-students.jpg";
 import benchPhoto from "@/app/images/linda1.jpg";
 
 const ticks = ["no experience needed", "software or robotics, or both", "every learner builds something"];
@@ -50,7 +50,7 @@ export default function Hero() {
               alt="Linda helping a group of children with a coding exercise in an LSR class in Nairobi"
               priority
               sizes="(min-width: 1024px) 560px, 92vw"
-              className="block aspect-[4/3] w-full object-cover"
+              className="block aspect-[5/6] w-full object-cover"
             />
           </div>
 
