@@ -17,14 +17,14 @@ export default function Hero() {
             For ages 6 to 18 in Nairobi. Students write code, wire up sensors and make a robot move,
             with an engineer beside them when it doesn't work the first time.
           </p>
-          <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4">
+          <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-4 sm:flex-nowrap">
             <a
               href="/bootcamps"
-              className="rounded-[10px] bg-yellow px-6 py-3.5 text-[17px] font-bold text-ink shadow-soft transition-transform hover:-translate-y-0.5"
+              className="shrink-0 whitespace-nowrap rounded-[10px] bg-yellow px-6 py-3.5 text-[17px] font-bold text-ink shadow-soft transition-transform hover:-translate-y-0.5"
             >
               Join a holiday bootcamp
             </a>
-            <a href="#schools" className="text-[17px] font-bold underline underline-offset-[6px]">
+            <a href="#schools" className="whitespace-nowrap text-[17px] font-bold underline underline-offset-[6px]">
               Schools: request a proposal
             </a>
           </div>
