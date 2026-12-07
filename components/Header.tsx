@@ -35,7 +35,7 @@ export default function Header() {
           href="/bootcamps"
           className="hidden rounded-[10px] bg-ink px-5 py-3 text-[16px] font-bold text-white transition-colors hover:bg-pink lg:inline-block"
         >
-          Join the December bootcamp
+          Join a holiday bootcamp
         </a>
 
         <button
@@ -62,7 +62,7 @@ export default function Header() {
               onClick={() => setOpen(false)}
               className="mb-2 mt-3 rounded-[10px] bg-yellow px-6 py-3.5 text-center font-bold text-ink shadow-soft"
             >
-              Join the December bootcamp
+              Join a holiday bootcamp
             </a>
           </nav>
         </div>
