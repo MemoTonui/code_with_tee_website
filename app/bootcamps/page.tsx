@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import Contact from "@/components/Contact";
 import { pageMetadata } from "@/app/lib/seo";
 import { JsonLd, breadcrumbSchema, faqSchema } from "@/components/seo/JsonLd";
-import classPhoto from "@/app/images/linda-teaching.jpg";
+import classPhoto from "@/app/images/class-coding.jpg";
 import teePhoto from "@/app/images/linda.jpg";
 import alfredPhoto from "@/app/images/alfie.jpg";
 
@@ -110,7 +110,7 @@ export default function BootcampsPage() {
                 <span className="tape -top-3.5 left-[44%] -rotate-[4deg]" aria-hidden="true" />
                 <Image
                   src={classPhoto}
-                  alt="Linda helping learners with a project at an LSR session"
+                  alt="Learners working together on a laptop at an LSR session"
                   priority
                   sizes="(min-width: 1024px) 560px, 92vw"
                   className="block aspect-[4/3] w-full object-cover"
